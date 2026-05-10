@@ -1,0 +1,7 @@
+{
+  "name": "Spotify",
+  "description": "A high-fidelity Spotify-inspired music player with user profile management, subscription plans, real-time friend chat, and an AI-powered playlist generator.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
